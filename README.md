@@ -1,16 +1,20 @@
-## Hi there 👋
+# 👋 Hi there! I'm a Python Developer
 
-<!--
-**SheetalDasari/SheetalDasari** is a ✨ _special_ ✨ repository because its `README.md` (this file) appears on your GitHub profile.
+I'm passionate about backend development, automation, and building efficient, scalable applications.
 
-Here are some ideas to get you started:
+## 🚀 Technologies I'm working with:
+- 🐍 Python
+- 🌐 Django & Flask
+- ⚙️ REST APIs & Automation
+- 🛠️ Git, GitHub, VS Code
 
-- 🔭 I’m currently working on ...
-- 🌱 I’m currently learning ...
-- 👯 I’m looking to collaborate on ...
-- 🤔 I’m looking for help with ...
-- 💬 Ask me about ...
-- 📫 How to reach me: ...
-- 😄 Pronouns: ...
-- ⚡ Fun fact: ...
--->
+## 📚 Currently learning:
+- Django Rest Framework (DRF)
+- Writing clean, maintainable code
+- Building projects for my portfolio
+
+## 🔍 Open to:
+- Remote Python backend developer roles
+- Collaborations on open-source or personal projects
+
+> 📫 Reach me on [LinkedIn](https://www.linkedin.com/) or here on GitHub!
